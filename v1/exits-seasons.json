@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "version": 1,
+  "seasons": [
+    { "id": "6ae4930d8814ccf1cd045e5b", "name": "UNTAR Control", "checked": "2026-12-27", "maps": {
+      "56f40101d2720b2a4d8b45d6": { "map": "customs", "exits": {
+        "f367bab752ed8474989104613d1151e9434f2bd4": {"name": "Railroad to Reserve", "needs": [{"sign": "alone", "say": "Only when you are alone"}], "opens": 10, "how": "hard"},
+        "ab12c1f902a669fb0c940820e8cc40d7131e3208": {"name": "UN Checkpoint", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}], "how": "hard"},
+        "59c2c12e375a1b45a8e5ac1a32c5581b593aa4df": {"name": "ZB-1011", "opens": 15, "how": "wait"},
+        "f4cdf3dbe54ef647a2a798266a39f1761f871b96": {"name": "Trailer Park", "needs": [{"sign": "gps", "say": "Needs a GPS, from Ragman"}], "how": "hard"},
+        "19695d05e08b49ce810d916a6047901797f2ae95": {"name": "UN Dorms V-Ex", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}], "how": "hard"} } },
+      "5704e3c2d2720bac5b8b4567": { "map": "woods", "exits": {
+        "66f71d2b38d7af05a0fa888343dda2d5df97b314": {"name": "ZB-016", "opens": 15, "how": "wait"},
+        "4974ff5e776497fdc1c633bbf740768865606fef": {"name": "Village Ford", "needs": [{"sign": "skill", "say": "Needs something, probably a skill level. Nobody has written down what"}], "how": "hard"},
+        "5e2529edb827c041cb4198afb28b8c1ded6eace9": {"name": "Outskirts", "needs": [{"sign": "gps", "say": "Needs a GPS, from Ragman"}], "how": "hard"},
+        "bd8c86edf705cfb2bd02f8ccc95e64ed3450760c": {"name": "UN Roadblock South", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}], "how": "hard"},
+        "69c8400dbe1a154ddc5a4617d3ae2053239f4f33": {"name": "RUAF Gate", "needs": [{"sign": "alone", "say": "Probably only when you are alone"}], "opens": 10, "how": "hard"},
+        "a146c5c24bd269c53efefdb65d3c588a616fe64d": {"name": "Abandoned UN Post", "needs": [{"sign": "bag", "say": "Only without a backpack"}], "how": "hard"},
+        "7fc08de080485172b8367d4c8b890c20b1659666": {"name": "UN Bridge V-Ex", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}], "how": "hard"} } },
+      "5704e4dad2720bb55b8b4567": { "map": "lighthouse", "exits": {
+        "cc16b27f07697867c3afe8731a5323f8b6db7574": {"name": "Armored Train", "needs": [{"sign": "train", "say": "Only while the train is there, from about 15 minutes into the raid"}], "how": "wait"},
+        "73ce3c0b6f2e55c2d5d38132e4046244cb7ddcfa": {"name": "Southern Road", "opens": 10, "how": "wait"},
+        "a2f8464f5b47a91fbc0ecf12e1183a8c4884d9b0": {"name": "Mountain Pass", "needs": [{"sign": "unknown", "say": "What it needs this season is not known. Before, it was a Red Rebel ice pick, paracord and no armor vest"}], "how": "hard"},
+        "7abf70359636bf5dc3515359a3553cb0731d4f4e": {"name": "UN Checkpoint North", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}], "how": "hard"},
+        "014665d5e412c7e8b6d22a6a6f913488f25aba9a": {"name": "Passage to Shoreline", "needs": [{"sign": "bag", "say": "Only without a backpack"}], "how": "hard"},
+        "ea246eff1c13f20a0cfc520e7a664e4439ba70a9": {"name": "UN Road to Reserve V-Ex", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}, {"sign": "price", "say": "Costs about 250 euros"}], "how": "hard"} } },
+      "5704e554d2720bac5b8b456e": { "map": "shoreline", "exits": {
+        "cf857a4cc48ed3c8c6dd27f7d55d6348ffbdbc68": {"name": "Tunnel", "needs": [{"sign": "skill", "say": "Needs Intellect level 7"}], "how": "hard"},
+        "ef41c42e56e8f67e5835245dd4f66c4ed8684db9": {"name": "Path to Lighthouse", "needs": [{"sign": "gps", "say": "Needs a GPS, from Ragman"}], "how": "hard"},
+        "a302bfd6b8b040202ce873db7386f930318c3f0b": {"name": "UN Checkpoint", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}], "how": "hard"},
+        "04d0f85f6abb2d77d803449be6918c26efc58478": {"name": "Railway Bridge", "needs": [{"sign": "alone", "say": "Probably only when you are alone"}], "opens": 10, "how": "hard"},
+        "aef6de6ce5e7c898a2a6a65c4433e683f4e06baa": {"name": "Pier Boat", "opens": 15, "how": "wait"},
+        "0809aa45bd1427d17f35877d6d28355e0c4b4245": {"name": "UN Road to North V-Ex", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}], "how": "hard"} } },
+      "5714dbc024597771384a510d": { "map": "interchange", "exits": {
+        "714a00d27d6ac36ca35a714c54b5517b32373914": {"name": "Railway Exfil", "opens": 15, "how": "wait"},
+        "56bd754c4ce1864b212e908114bd6190940e01c2": {"name": "UN Checkpoint", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}], "how": "hard"},
+        "0db6fea7c6f1d1cb9c0a442526b0cdb6a3f88fee": {"name": "Exit to Railway", "needs": [{"sign": "skill", "say": "Needs something, probably a skill level. Nobody has written down what"}], "how": "hard"},
+        "a4eda5696382702ab6c5eab2a5206755a46480af": {"name": "Roadside Pipeline", "needs": [{"sign": "bag", "say": "Only without a backpack"}, {"sign": "alone", "say": "Only when you are alone"}], "how": "hard"},
+        "d776dbf5f7e476e705b95bdc94c7d5710655da8c": {"name": "UN Power Station V-Ex", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}], "how": "hard"} } },
+      "5714dc692459777137212e12": { "map": "streets-of-tarkov", "exits": {
+        "51cfcc623bcf29fa75c44fe4997e4b130ffbba34": {"name": "Collapsed Crane", "needs": [{"sign": "skill", "say": "Needs something, probably a skill level. Nobody has written down what"}], "how": "hard"},
+        "62268c2eccf21f2a38b8ad9c7a18fcdd470b6ff3": {"name": "Crash Site", "opens": 15, "how": "wait"},
+        "faaa78ad8ea79ae073fc497da44fedc3cc0364be": {"name": "Damaged House", "opens": 10, "how": "wait"},
+        "321358e7c712157a0692f8212c0ce644a85d8d9a": {"name": "Stylobate Building Elevator", "opens": 10, "how": "wait"},
+        "d6ad5db0e5a244dbf1bd876325a357d1030fe6b1": {"name": "Sewer River", "needs": [{"sign": "bag", "say": "Only without a backpack"}], "how": "hard"},
+        "dd263ba81dc18be1d7e25f213b19481699c0a898": {"name": "UN Expo Checkpoint", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}], "how": "hard"},
+        "f71570c07f1f8b40a2faafda5c07dd6a74845b94": {"name": "UN Primorsky V-Ex", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}], "how": "hard"} } },
+      "653e6760052c01c1c805532f": { "map": "ground-zero", "exits": {
+        "58b21021d80db728cd7db688a00677980593bf85": {"name": "Nakatani Basement Stairs", "needs": [{"sign": "skill", "say": "Needs Endurance level 5"}], "how": "hard"},
+        "af20846a32f03fec90986c60eb732da7b87f72b0": {"name": "Emercom Checkpoint", "opens": 15, "how": "wait"},
+        "b12fdc2e9b47d318ef18343cc16e8321e49cc1b9": {"name": "UN Police Cordon V-Ex", "needs": [{"sign": "peace", "say": "Only while the UN is not hostile to you"}], "how": "hard"},
+        "40aeee342f64621cc8f5f2cc68074aa45b46182f": {"name": "Meat Truck Hatch", "needs": [{"sign": "bag", "say": "Only without a backpack"}, {"sign": "alone", "say": "Probably only when you are alone"}], "how": "hard"} } },
+      "65b8d6f5cdde2479cb2a3125": { "map": "ground-zero-21", "exits": {
+        "c812e0bac1d630c34af374428e34cf10dc344e9b": {"name": "Emercom Checkpoint", "opens": 15, "how": "wait"},
+        "1bb328c35dbf9c2127defe6df5a48c630ece92a1": {"name": "Nakatani Basement Stairs", "needs": [{"sign": "skill", "say": "Needs Endurance level 10"}], "how": "hard"} } },
+      "69af492a4819ea4ba10a69c5": { "map": "icebreaker", "exits": {
+        "9bf65c4c24d0153f1542a90ddabadb37198ab9ff": {"name": "Helicopter", "needs": [{"sign": "flare", "say": "Needs a green flare"}, {"sign": "price", "say": "Costs about 2,400 euros"}], "how": "hard"} } }
+    } }
+  ]
+}

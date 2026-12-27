@@ -1,0 +1,10 @@
+{
+  "formatVersion": 1,
+  "version": 1,
+  "date": "2026-12-27",
+  "files": [
+    { "name": "exits.json", "bytes": 15320, "sha256": "0de34accadd6aac73407826ebe7f3ffd037ed04cf3064d76bd575b919a6d3234" },
+    { "name": "exits-seasons.json", "bytes": 7921, "sha256": "82c18540deeec83ec73cb63fb01650b78ea1b5b8f2dac1e1d0b22699cea739d0" },
+    { "name": "loot-odds.bin", "bytes": 1808581, "sha256": "190b8b8bf6898fff2bdfec856982f6f26900fef94ef45b0fa2573afac3c782fd" }
+  ]
+}
