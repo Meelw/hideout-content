@@ -1,10 +1,14 @@
 {
   "formatVersion": 1,
-  "version": 1,
-  "date": "2026-12-27",
+  "version": 2,
+  "date": "2026-12-28",
   "files": [
     { "name": "exits.json", "bytes": 15320, "sha256": "0de34accadd6aac73407826ebe7f3ffd037ed04cf3064d76bd575b919a6d3234" },
     { "name": "exits-seasons.json", "bytes": 7921, "sha256": "82c18540deeec83ec73cb63fb01650b78ea1b5b8f2dac1e1d0b22699cea739d0" },
-    { "name": "loot-odds.bin", "bytes": 1808581, "sha256": "190b8b8bf6898fff2bdfec856982f6f26900fef94ef45b0fa2573afac3c782fd" }
+    { "name": "loot-odds.bin", "bytes": 1808581, "sha256": "190b8b8bf6898fff2bdfec856982f6f26900fef94ef45b0fa2573afac3c782fd" },
+    { "name": "quest-levels.json", "bytes": 7174, "sha256": "a65c14159f12bdb08abf6f7e9b017ffa9a826e5267429376c675043b3fa2e967" },
+    { "name": "edition-gifts.json", "bytes": 1543, "sha256": "c918f3971517da86fc46ab7e96795f58347c8b67309fd93d572adc4469cef477" },
+    { "name": "hideout-rates.json", "bytes": 1487, "sha256": "1804be67a714ee809cd441c044268b77bcca0d07b118d61204e251c98f3b49f7" },
+    { "name": "perk-effects.json", "bytes": 725, "sha256": "bdf3c78b4390c0f29ef05866902646c12d7dd4c6857e47b5afe31c02497c6e8f" }
   ]
 }

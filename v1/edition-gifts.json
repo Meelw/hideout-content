@@ -1,0 +1,13 @@
+{
+  "stations": [
+    {"edition": "standard", "station": "5d484fc0654e76006657e0ab", "level": 1, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout?oldid=370568", "date": "2026-12-25"},
+    {"edition": "leftBehind", "station": "5d484fc0654e76006657e0ab", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout?oldid=370568", "date": "2026-12-25"},
+    {"edition": "prepareForEscape", "station": "5d484fc0654e76006657e0ab", "level": 3, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout?oldid=370568", "date": "2026-12-25"},
+    {"edition": "edgeOfDarkness", "station": "5d484fc0654e76006657e0ab", "level": 4, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout?oldid=370568", "date": "2026-12-25"},
+    {"edition": "unheard", "station": "5d484fc0654e76006657e0ab", "level": 4, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout?oldid=370568", "date": "2026-12-25"},
+    {"edition": "unheard", "station": "667298e75ea6b4493c08f266", "level": 1, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout?oldid=370568", "date": "2026-12-25"}
+  ],
+  "reputation": [
+    {"editions": ["edgeOfDarkness", "unheard"], "traders": ["54cb50c76803fa8b248b4571", "54cb57776803fa99248b456e", "579dc571d53a0658a154fbec", "58330581ace78e27b8b10cee", "5935c25fb3acc3127c3d8cd9", "5a7c2eca46aef81a7ca2145d", "5ac3b934156ae10c4430e83c", "5c0647fdd443bc2504c2d371"], "amount": 0.2, "source": "https://github.com/Wilsman/tarkov-data-overlay/blob/main/src/additions/editions.json5", "date": "2026-12-26"}
+  ]
+}

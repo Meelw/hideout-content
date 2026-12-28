@@ -1,0 +1,9 @@
+{
+  "effects": [
+    {"name": "Tough Times", "effect": "unknownCooldown", "source": "https://json.tarkov.dev/pvp-season/season_en", "date": "2026-12-27"},
+    {"name": "No Flea Market", "effect": "noFlea", "source": "https://json.tarkov.dev/pvp-season/season_en", "date": "2026-12-27"},
+    {"name": "No Scav Runs", "effect": "noScav", "source": "https://json.tarkov.dev/pvp-season/season_en", "date": "2026-12-27"},
+    {"name": "Advanced Hideout", "effect": "prebuilt", "source": "https://json.tarkov.dev/pvp-season/season_en", "date": "2026-12-27"},
+    {"name": "Zero to Hero", "effect": "emptyStart", "source": "https://json.tarkov.dev/pvp-season/season_en and owner observation 2026-12-26", "date": "2026-12-27"}
+  ]
+}

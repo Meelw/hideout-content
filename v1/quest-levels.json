@@ -1,0 +1,50 @@
+{
+  "counters": [
+    {"id": "6a20540cf1b67a977cc5a088", "trader": "54cb50c76803fa8b248b4571", "level": 1, "source": "https://escapefromtarkov.fandom.com/wiki/Shootout_Picnic", "date": "2026-12-25"},
+    {"id": "6a2688488bba18e0b0187a04", "trader": "54cb50c76803fa8b248b4571", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/Postman_Pat_-_Part_1", "date": "2026-12-25"},
+    {"id": "6a32651a811905ed0cac0973", "trader": "54cb50c76803fa8b248b4571", "level": 3, "source": "https://escapefromtarkov.fandom.com/wiki/Documents", "date": "2026-12-25"},
+    {"id": "6a326525789ae12ecb0b2807", "trader": "54cb50c76803fa8b248b4571", "level": 4, "source": "https://escapefromtarkov.fandom.com/wiki/Unique_Experience", "date": "2026-12-25"},
+    {"id": "6a4e4ab3ecd1145894d00990", "trader": "54cb57776803fa99248b456e", "level": 1, "source": "https://escapefromtarkov.fandom.com/wiki/Shortage", "date": "2026-12-25"},
+    {"id": "6a4e4aed3ded7a18126603f6", "trader": "54cb57776803fa99248b456e", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/General_Wares", "date": "2026-12-25"},
+    {"id": "6a4e4b28629dc64c4001967c", "trader": "54cb57776803fa99248b456e", "level": 3, "source": "https://escapefromtarkov.fandom.com/wiki/Car_Repair", "date": "2026-12-25"},
+    {"id": "6a56925b1c30ba5a77c7c518", "trader": "54cb57776803fa99248b456e", "level": 4, "source": "https://escapefromtarkov.fandom.com/wiki/Crisis", "date": "2026-12-25"},
+    {"id": "6a59f3ba06c8949abad30871", "trader": "58330581ace78e27b8b10cee", "level": 1, "source": "https://escapefromtarkov.fandom.com/wiki/Informed_Means_Armed", "date": "2026-12-25"},
+    {"id": "6a5a111de1f417ac80a163e5", "trader": "58330581ace78e27b8b10cee", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/Stirrup", "date": "2026-12-25"},
+    {"id": "6a5a115181116e807b55f258", "trader": "58330581ace78e27b8b10cee", "level": 3, "source": "https://escapefromtarkov.fandom.com/wiki/Rigged_Game", "date": "2026-12-25"},
+    {"id": "6a5a1192efde11cc7105b18f", "trader": "58330581ace78e27b8b10cee", "level": 4, "source": "https://escapefromtarkov.fandom.com/wiki/Night_Sweep", "date": "2026-12-25"},
+    {"id": "6a5ba40fe5c4eaef5610f232", "trader": "5935c25fb3acc3127c3d8cd9", "level": 1, "source": "https://escapefromtarkov.fandom.com/wiki/Tigr_Safari", "date": "2026-12-25"},
+    {"id": "6a5ba450a7851e16ce0bde44", "trader": "5935c25fb3acc3127c3d8cd9", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/Eagle_Eye", "date": "2026-12-25"},
+    {"id": "6a5ba48b8cfd0bddb3d4d2e1", "trader": "5935c25fb3acc3127c3d8cd9", "level": 3, "source": "https://escapefromtarkov.fandom.com/wiki/Cargo_X", "date": "2026-12-25"},
+    {"id": "6a5ba4c57cbb93b629051591", "trader": "5935c25fb3acc3127c3d8cd9", "level": 4, "source": "https://escapefromtarkov.fandom.com/wiki/Peacekeeping_Mission", "date": "2026-12-25"},
+    {"id": "6a3171c927ca9591bf4db1c4", "trader": "5a7c2eca46aef81a7ca2145d", "level": 1, "source": "https://escapefromtarkov.fandom.com/wiki/Gunsmith_-_AKS-74U", "date": "2026-12-25"},
+    {"id": "6a3c0fefbea2d2ad581c090b", "trader": "5a7c2eca46aef81a7ca2145d", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/Ill-Wisher", "date": "2026-12-25"},
+    {"id": "6a3cf95c6b35530c4a4f532e", "trader": "5a7c2eca46aef81a7ca2145d", "level": 3, "source": "https://escapefromtarkov.fandom.com/wiki/Gunsmith_-_AKS-74N", "date": "2026-12-25"},
+    {"id": "6a3d1c0990e9ffe15463e961", "trader": "5a7c2eca46aef81a7ca2145d", "level": 4, "source": "https://escapefromtarkov.fandom.com/wiki/Shooter_Born_in_Heaven", "date": "2026-12-25"},
+    {"id": "6a4b339f18db62e03b4f7ded", "trader": "5ac3b934156ae10c4430e83c", "level": 1, "source": "https://escapefromtarkov.fandom.com/wiki/Dressed_to_Kill", "date": "2026-12-25"},
+    {"id": "6a4b4e6a30dac4b01af220aa", "trader": "5ac3b934156ae10c4430e83c", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/Sew_it_Good_-_Part_1", "date": "2026-12-25"},
+    {"id": "6a4b9c9a60b56d421cceea18", "trader": "5ac3b934156ae10c4430e83c", "level": 3, "source": "https://escapefromtarkov.fandom.com/wiki/Living_High_is_Not_a_Crime", "date": "2026-12-25"},
+    {"id": "6a43a01ccc83aceedd35f09c", "trader": "5c0647fdd443bc2504c2d371", "level": 1, "source": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Woods_Keeper", "date": "2026-12-25"},
+    {"id": "6a43a095bfef0cd74c298963", "trader": "5c0647fdd443bc2504c2d371", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/Courtesy_Visit", "date": "2026-12-25"},
+    {"id": "6a43a13633c97d216dfc85de", "trader": "5c0647fdd443bc2504c2d371", "level": 3, "source": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Secured_Perimeter", "date": "2026-12-25"},
+    {"id": "6a43a16dde81644a7951f31b", "trader": "5c0647fdd443bc2504c2d371", "level": 4, "source": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Relentless", "date": "2026-12-25"}
+  ],
+  "noted": [
+    {"id": "59c512ad86f7741f0d09de9b", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/The_Punisher_-_Part_1", "date": "2026-12-25"},
+    {"id": "60e71b9bbd90872cb85440f3", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/Capturing_Outposts", "date": "2026-12-25"},
+    {"id": "6391359b9444fb141f4e6ee6", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/You've_Got_Mail", "date": "2026-12-25"},
+    {"id": "639136d68ba6894d155e77cf", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/Green_Corridor", "date": "2026-12-25"},
+    {"id": "64e7b9bffd30422ed03dad38", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/District_Patrol", "date": "2026-12-25"},
+    {"id": "669fa399033a3ce9870338a8", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/Possessor", "date": "2026-12-25"},
+    {"id": "6752f6d83038f7df520c83e8", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/A_Helping_Hand", "date": "2026-12-25"},
+    {"id": "5d25e2e286f77444001e2e48", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Sellout", "date": "2026-12-25"},
+    {"id": "60c0c018f7afb4354815096a", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Factory_Chief", "date": "2026-12-25"},
+    {"id": "64e7b971f9d6fa49d6769b44", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Big_Game", "date": "2026-12-25"},
+    {"id": "6578eb36e5020875d64645cd", "level": 2, "source": "https://escapefromtarkov.fandom.com/wiki/The_Huntsman_Path_-_Crooked_Cop", "date": "2026-12-25"}
+  ],
+  "levelless": [
+    {"id": "69ce1de03e15cd80bd06f6c9", "source": "https://escapefromtarkov.fandom.com/wiki/Oil_Change", "date": "2026-12-25"},
+    {"id": "69ce204c8702b378f9091e4b", "source": "https://escapefromtarkov.fandom.com/wiki/War_Never_Changes", "date": "2026-12-25"},
+    {"id": "69ce21e990144e437802b1e0", "source": "https://escapefromtarkov.fandom.com/wiki/Fresh_Stock", "date": "2026-12-25"},
+    {"id": "69ce1cfb298a6529b30d712b", "source": "https://escapefromtarkov.fandom.com/wiki/A_Wedge_Between_Us", "date": "2026-12-25"}
+  ]
+}

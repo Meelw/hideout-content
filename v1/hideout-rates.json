@@ -1,0 +1,13 @@
+{
+  "burnPerHour": {"value": 4.75, "source": "https://escapefromtarkov.fandom.com/wiki/Metal_fuel_tank?oldid=372707", "date": "2026-12-27"},
+  "skillSaving": {"value": 0.005, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout_Management?oldid=371448", "date": "2026-12-27"},
+  "skillTop": {"value": 50, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout_Management?oldid=371448", "date": "2026-12-27"},
+  "elite": {"value": 51, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout_Management?oldid=371448", "date": "2026-12-27"},
+  "eliteFuelSlots": {"value": 2, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout_Management?oldid=371448", "date": "2026-12-27"},
+  "extraCard": {"value": 0.041225, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout?oldid=370568", "date": "2026-12-27"},
+  "waitingCoins": {"value": 3, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout?oldid=370568", "date": "2026-12-27"},
+  "eliteWaitingCoins": {"value": 5, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout?oldid=370568", "date": "2026-12-27"},
+  "bonusPerLevel": {"value": 0.01, "source": "https://escapefromtarkov.fandom.com/wiki/Hideout_Management?oldid=371448", "date": "2026-12-27"},
+  "craftSaving": {"value": 0.0075, "source": "https://tarkov.help/en/article/crafting-skill", "date": "2026-12-24"},
+  "exitSaving": {"value": 0.001, "source": "https://escapefromtarkov.fandom.com/wiki/Charisma?oldid=360740", "date": "2026-12-27"}
+}
